@@ -4,8 +4,8 @@ const CONFIG = {
   rent: "₹ 00,000 / month",
   location: "Flat G2, Block B, The Lawnz Apartments, Kokapet, Hyderabad, Telangana 500075",
   mapQuery: "The Lawnz Apartments Kokapet Hyderabad 500075",
-  phone: "+910000000000",      // digits with country code
-  whatsapp: "910000000000",    // country code + number, no + or spaces
+  phone: "+918019571919",      // digits with country code
+  whatsapp: "918019571919",    // country code + number, no + or spaces
 };
 // ========================
 
