@@ -1,7 +1,6 @@
 // ====== EDIT THESE ======
 const CONFIG = {
   bedrooms: "3",
-  rent: "₹ 00,000 / month",
   location: "Flat G2, Block B, The Lawnz Apartments, Kokapet, Hyderabad, Telangana 500075",
   mapQuery: "The Lawnz Apartments Kokapet Hyderabad 500075",
   phone: "+918019571919",      // digits with country code
